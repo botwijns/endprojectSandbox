@@ -130,7 +130,7 @@ const ROOT_MIDI = 60;                 // middle C
 // sweeps across in the same direction the columns represent.
 const STEP_PANNERS: AudioNode[] = Array.from({ length: STEPS }, (_, step) => {
     const panner = ctx.createStereoPanner();
-    panner.pan.value = -1 + (2 * step) / (STEPS - 1);
+    panner.pan.value = 0
     panner.connect(ctx.destination);
     return panner;
 });
