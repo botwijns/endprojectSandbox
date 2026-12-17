@@ -1,0 +1,46 @@
+{
+  "name": "voorbeeld",
+  "surveyAtEnd": false,
+  "sharedAudio": true,
+  "gorilla": 0,
+  "blackoutBetween": true,
+  "segments": [
+    {
+      "proto": "p5",
+      "mode": "game",
+      "params": {
+        "days": 1,
+        "fishFirstDay": 2,
+        "maxExtraPerDay": 1,
+        "gorilla": false,
+        "gorillaAt": 2
+      },
+      "blackout": true
+    },
+    {
+      "proto": "p6",
+      "mode": "game",
+      "params": {
+        "songCount": 2,
+        "briefs": [
+          "feest"
+        ],
+        "speech": true,
+        "randomNote": false,
+        "gorilla": false,
+        "gorillaAt": 2
+      }
+    },
+    {
+      "proto": "p7",
+      "mode": "game",
+      "params": {
+        "questions": 1,
+        "carryRatings": false,
+        "gorilla": false,
+        "gorillaAt": 3
+      },
+      "blackout": true
+    }
+  ]
+}
